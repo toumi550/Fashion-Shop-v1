@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panier - Fashion Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header scrolled" id="header">
+        <div class="header__container">
+            <a href="index.html" class="header__logo">FASHION<span>SHOP</span></a>
+            <nav class="header__nav" id="nav">
+                <a href="index.html" class="header__nav-link" data-i18n="nav.home">Accueil</a>
+                <a href="index.html#categories" class="header__nav-link" data-i18n="nav.categories">Catégories</a>
+                <a href="index.html#products" class="header__nav-link" data-i18n="nav.products">Produits</a>
+                <a href="index.html#about" class="header__nav-link" data-i18n="nav.about">À propos</a>
+                <a href="index.html#contact" class="header__nav-link" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <div class="header__actions">
+                <button class="header__lang-btn" id="langToggle">AR</button>
+                <a href="cart.html" class="header__cart">
+                    <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    <span class="header__cart-count" id="cartCount">0</span>
+                </a>
+                <button class="header__menu-toggle" id="menuToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cart Section -->
+    <section class="section">
+        <div class="cart">
+            <div class="section__header">
+                <p class="section__subtitle" data-i18n="cart.subtitle">Votre Sélection</p>
+                <h1 class="section__title" data-i18n="cart.title">Panier</h1>
+            </div>
+            
+            <div class="cart__container" id="cartContainer">
+                <!-- Cart Items -->
+                <div class="cart__items" id="cartItems">
+                    <div class="cart__header">
+                        <h2 class="cart__title" data-i18n="cart.itemsTitle">Articles</h2>
+                        <span class="cart__count" id="cartItemsCount">0 articles</span>
+                    </div>
+                    <!-- Items will be loaded dynamically -->
+                </div>
+
+                <!-- Cart Summary -->
+                <div class="cart__summary">
+                    <h3 class="cart__summary-title" data-i18n="cart.summaryTitle">Résumé</h3>
+                    <div class="cart__summary-row">
+                        <span data-i18n="cart.subtotal">Sous-total</span>
+                        <span id="cartSubtotal">0 DA</span>
+                    </div>
+                    <div class="cart__summary-row">
+                        <span data-i18n="cart.shipping">Livraison</span>
+                        <span id="cartShipping" data-i18n="cart.freeShipping">Gratuite</span>
+                    </div>
+                    <div class="cart__summary-total">
+                        <span data-i18n="cart.total">Total</span>
+                        <span id="cartTotal">0 DA</span>
+                    </div>
+                    <a href="order.html" class="btn btn--primary btn--large cart__checkout-btn" id="checkoutBtn" data-i18n="cart.checkout">
+                        Passer la commande
+                    </a>
+                </div>
+            </div>
+
+            <!-- Empty Cart -->
+            <div class="cart__empty" id="cartEmpty" style="display: none;">
+                <svg class="cart__empty-icon" viewBox="0 0 24 24">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                </svg>
+                <h2 class="cart__empty-title" data-i18n="cart.emptyTitle">Votre panier est vide</h2>
+                <p class="cart__empty-text" data-i18n="cart.emptyText">Découvrez notre collection et ajoutez vos articles préférés.</p>
+                <a href="index.html#products" class="btn btn--primary" data-i18n="cart.continueShopping">Continuer mes achats</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <div class="footer__logo">FASHION<span>SHOP</span></div>
+                    <p class="footer__description" data-i18n="footer.description">Votre destination premium pour la mode masculine.</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link">
+                            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__column-title" data-i18n="footer.links">Liens Rapides</h4>
+                    <ul class="footer__links">
+                        <li><a href="index.html" class="footer__link" data-i18n="nav.home">Accueil</a></li>
+                        <li><a href="index.html#categories" class="footer__link" data-i18n="nav.categories">Catégories</a></li>
+                        <li><a href="index.html#products" class="footer__link" data-i18n="nav.products">Produits</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__column-title" data-i18n="footer.categories">Catégories</h4>
+                    <ul class="footer__links">
+                        <li><a href="#" class="footer__link" data-i18n="categories.clothing">Vêtements Homme</a></li>
+                        <li><a href="#" class="footer__link" data-i18n="categories.sneakers">Baskets Homme</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__column-title" data-i18n="footer.contact">Contact</h4>
+                    <ul class="footer__links">
+                        <li><span class="footer__link">contact@fashionshop.com</span></li>
+                        <li><span class="footer__link">+213 555 123 456</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright" data-i18n="footer.copyright">© 2025 Fashion Shop. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            renderCart();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Shop - Mode Homme Premium</title>
+    <meta name="description" content="Fashion Shop - Boutique de mode homme premium. Vêtements et baskets des plus grandes marques.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader__content">
+            <div class="loader__logo">FASHION<span>SHOP</span></div>
+            <div class="loader__spinner"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header__container">
+            <a href="index.html" class="header__logo">FASHION<span>SHOP</span></a>
+            <nav class="header__nav" id="nav">
+                <a href="index.html" class="header__nav-link" data-i18n="nav.home">Accueil</a>
+                <a href="#categories" class="header__nav-link" data-i18n="nav.categories">Catégories</a>
+                <a href="#products" class="header__nav-link" data-i18n="nav.products">Produits</a>
+                <a href="#about" class="header__nav-link" data-i18n="nav.about">À propos</a>
+                <a href="#contact" class="header__nav-link" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <div class="header__actions">
+                <button class="header__lang-btn" id="langToggle">AR</button>
+                <a href="cart.html" class="header__cart">
+                    <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    <span class="header__cart-count" id="cartCount">0</span>
+                </a>
+                <button class="header__menu-toggle" id="menuToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero__bg">
+            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=1920&q=80" alt="Fashion Shop Hero" class="hero__bg-image">
+        </div>
+        <div class="hero__content">
+            <p class="hero__subtitle" data-i18n="hero.subtitle">Collection Exclusive 2025</p>
+            <h1 class="hero__title">
+                <span data-i18n="hero.title1">L'Élégance</span>
+                <span data-i18n="hero.title2">Masculine</span>
+            </h1>
+            <p class="hero__description" data-i18n="hero.description">Découvrez notre collection exclusive de vêtements et baskets pour homme. Style, qualité et raffinement.</p>
+            <div class="hero__cta">
+                <a href="#products" class="btn btn--primary btn--large" data-i18n="hero.cta1">Découvrir</a>
+                <a href="#categories" class="btn btn--secondary btn--large" data-i18n="hero.cta2">Nos Catégories</a>
+            </div>
+        </div>
+        <div class="hero__scroll">
+            <span data-i18n="hero.scroll">Défiler</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section--dark" id="about">
+        <div class="about">
+            <div class="about__image animate-slide-in-left">
+                <img src="https://images.unsplash.com/photo-1507680434567-5739c80be1ac?w=800&q=80" alt="Fashion Shop Store">
+            </div>
+            <div class="about__content animate-slide-in-right">
+                <p class="section__subtitle" data-i18n="about.subtitle">Notre Histoire</p>
+                <h2 class="section__title" data-i18n="about.title">Fashion Shop, L'Excellence au Masculin</h2>
+                <p class="section__description" data-i18n="about.description">Depuis notre création, Fashion Shop s'est imposé comme la référence de la mode masculine premium. Nous sélectionnons avec soin les plus grandes marques pour vous offrir des vêtements et baskets d'exception.</p>
+                <div class="about__features">
+                    <div class="about__feature">
+                        <div class="about__feature-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3 class="about__feature-title" data-i18n="about.feature1.title">Qualité Premium</h3>
+                        <p class="about__feature-text" data-i18n="about.feature1.text">Produits authentiques des meilleures marques</p>
+                    </div>
+                    <div class="about__feature">
+                        <div class="about__feature-icon">
+                            <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                        </div>
+                        <h3 class="about__feature-title" data-i18n="about.feature2.title">Livraison Rapide</h3>
+                        <p class="about__feature-text" data-i18n="about.feature2.text">Expédition sous 24-48h</p>
+                    </div>
+                    <div class="about__feature">
+                        <div class="about__feature-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <h3 class="about__feature-title" data-i18n="about.feature3.title">Service Client</h3>
+                        <p class="about__feature-text" data-i18n="about.feature3.text">Assistance 7j/7</p>
+                    </div>
+                    <div class="about__feature">
+                        <div class="about__feature-icon">
+                            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <h3 class="about__feature-title" data-i18n="about.feature4.title">Paiement Sécurisé</h3>
+                        <p class="about__feature-text" data-i18n="about.feature4.text">Transactions 100% sécurisées</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section" id="categories">
+        <div class="section__header animate-fade-in-up">
+            <p class="section__subtitle" data-i18n="categories.subtitle">Explorez</p>
+            <h2 class="section__title" data-i18n="categories.title">Nos Catégories</h2>
+            <p class="section__description" data-i18n="categories.description">Découvrez notre sélection de vêtements et baskets pour homme des plus grandes marques.</p>
+        </div>
+        <div class="categories">
+            <div class="categories__grid">
+                <div class="category-card animate-fade-in-up" data-category="clothing" onclick="filterProducts('clothing')">
+                    <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=800&q=80" alt="Vêtements Homme" class="category-card__image">
+                    <div class="category-card__content">
+                        <h3 class="category-card__title" data-i18n="categories.clothing">Vêtements Homme</h3>
+                        <p class="category-card__count" data-i18n="categories.clothingCount">+50 Produits</p>
+                    </div>
+                    <div class="category-card__arrow">
+                        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </div>
+                </div>
+                <div class="category-card animate-fade-in-up" data-category="sneakers" onclick="filterProducts('sneakers')">
+                    <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800&q=80" alt="Baskets Homme" class="category-card__image">
+                    <div class="category-card__content">
+                        <h3 class="category-card__title" data-i18n="categories.sneakers">Baskets Homme</h3>
+                        <p class="category-card__count" data-i18n="categories.sneakersCount">+30 Produits</p>
+                    </div>
+                    <div class="category-card__arrow">
+                        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section section--light" id="products">
+        <div class="section__header animate-fade-in-up">
+            <p class="section__subtitle" data-i18n="products.subtitle">Nouveautés 2025</p>
+            <h2 class="section__title" data-i18n="products.title">Nos Produits</h2>
+            <p class="section__description" data-i18n="products.description">Les dernières tendances de la mode masculine.</p>
+        </div>
+        <div class="products">
+            <div class="products__grid" id="productsGrid">
+                <!-- Products will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section section--dark" id="gallery">
+        <div class="section__header animate-fade-in-up">
+            <p class="section__subtitle" data-i18n="gallery.subtitle">Inspiration</p>
+            <h2 class="section__title" data-i18n="gallery.title">Notre Galerie</h2>
+        </div>
+        <div class="gallery">
+            <div class="gallery__grid">
+                <div class="gallery__item animate-scale-in">
+                    <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=800&q=80" alt="Gallery 1">
+                </div>
+                <div class="gallery__item animate-scale-in">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80" alt="Gallery 2">
+                </div>
+                <div class="gallery__item animate-scale-in">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80" alt="Gallery 3">
+                </div>
+                <div class="gallery__item animate-scale-in">
+                    <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=600&q=80" alt="Gallery 4">
+                </div>
+                <div class="gallery__item animate-scale-in">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&q=80" alt="Gallery 5">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section" id="testimonials">
+        <div class="section__header animate-fade-in-up">
+            <p class="section__subtitle" data-i18n="testimonials.subtitle">Avis Clients</p>
+            <h2 class="section__title" data-i18n="testimonials.title">Ce Qu'ils Disent</h2>
+        </div>
+        <div class="testimonials">
+            <div class="testimonials__slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-card__quote">"</div>
+                    <p class="testimonial-card__text" data-i18n="testimonials.t1.text">Excellent service et produits de qualité. Je recommande vivement Fashion Shop pour tous les amateurs de mode masculine.</p>
+                    <div class="testimonial-card__author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Client" class="testimonial-card__avatar">
+                        <div>
+                            <h4 class="testimonial-card__name">Mohamed A.</h4>
+                            <p class="testimonial-card__role" data-i18n="testimonials.t1.role">Client Fidèle</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-card__quote">"</div>
+                    <p class="testimonial-card__text" data-i18n="testimonials.t2.text">Les baskets que j'ai achetées sont authentiques et la livraison était rapide. Très satisfait de mon expérience.</p>
+                    <div class="testimonial-card__author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Client" class="testimonial-card__avatar">
+                        <div>
+                            <h4 class="testimonial-card__name">Karim B.</h4>
+                            <p class="testimonial-card__role" data-i18n="testimonials.t2.role">Nouveau Client</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-card__quote">"</div>
+                    <p class="testimonial-card__text" data-i18n="testimonials.t3.text">Une boutique de confiance avec un excellent choix de marques premium. Le service client est irréprochable.</p>
+                    <div class="testimonial-card__author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Client" class="testimonial-card__avatar">
+                        <div>
+                            <h4 class="testimonial-card__name">Youssef M.</h4>
+                            <p class="testimonial-card__role" data-i18n="testimonials.t3.role">Client VIP</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer__container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <div class="footer__logo">FASHION<span>SHOP</span></div>
+                    <p class="footer__description" data-i18n="footer.description">Votre destination premium pour la mode masculine. Vêtements et baskets des plus grandes marques.</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link">
+                            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__column-title" data-i18n="footer.links">Liens Rapides</h4>
+                    <ul class="footer__links">
+                        <li><a href="index.html" class="footer__link" data-i18n="nav.home">Accueil</a></li>
+                        <li><a href="#categories" class="footer__link" data-i18n="nav.categories">Catégories</a></li>
+                        <li><a href="#products" class="footer__link" data-i18n="nav.products">Produits</a></li>
+                        <li><a href="#about" class="footer__link" data-i18n="nav.about">À propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__column-title" data-i18n="footer.categories">Catégories</h4>
+                    <ul class="footer__links">
+                        <li><a href="#" class="footer__link" data-i18n="categories.clothing">Vêtements Homme</a></li>
+                        <li><a href="#" class="footer__link" data-i18n="categories.sneakers">Baskets Homme</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__column-title" data-i18n="footer.contact">Contact</h4>
+                    <ul class="footer__links">
+                        <li><span class="footer__link">contact@fashionshop.com</span></li>
+                        <li><span class="footer__link">+213 555 123 456</span></li>
+                        <li><span class="footer__link" data-i18n="footer.address">Alger, Algérie</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright" data-i18n="footer.copyright">© 2025 Fashion Shop. Tous droits réservés.</p>
+                <a href="admin.html" class="footer__admin-link">Admin</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
